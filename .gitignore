@@ -1,0 +1,14 @@
+# Bundled local Flutter SDK (install separately)
+flutter_windows_3.44.4-stable/
+flutter_windows_3.44.4-stable.zip
+
+# Brain tooling artifacts
+.brain/
+.brain-*.json
+.brain-session-feedback.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
